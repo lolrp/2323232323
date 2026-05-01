@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CUPSIZE — Музыка</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <div class="preloader" id="preloader">
+  <div class="preloader-text">CUPSIZE</div>
+  <div class="preloader-line"></div>
+</div>
+
+<div class="custom-cursor" id="customCursor"></div>
+<header class="header">
+  <div class="nav-wrap">
+    <a class="logo glitch" href="index.html">CUPSIZE</a>
+
+    <nav class="nav">
+      <a href="about.html">Об артисте</a>
+      <a href="music.html">Музыка</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="concerts.html">Концерты</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div>
+      <button class="icon-btn" id="themeBtn" title="Сменить тему">◐</button>
+      <button class="icon-btn burger" id="menuBtn" title="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<aside class="mobile-menu" id="mobileMenu">
+  <button class="icon-btn" id="closeMenu">×</button>
+
+  <nav>
+    <a href="about.html">Об артисте</a>
+    <a href="music.html">Музыка</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="concerts.html">Концерты</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+</aside>
+
+
+  
+
+
+<main class="page">
+  <section class="container reveal">
+    <h1 class="section-title">Музыка</h1>
+
+    <p class="lead">
+      Треки CUPSIZE звучат как ночная прогулка без маршрута: резкий ритм, напряжение, танец и ощущение, что всё происходит прямо сейчас.
+    </p>
+
+    <p class="lead small-lead">
+      Включай треки, переключай настроение и собирай свой плейлист.
+    </p>
+<div class="music-layout">
+  <div class="track-list">
+        <div class="track active-track" data-title="Ты любишь танцевать" data-src="music/cupsize-ty-lyubish-tancevat.mp3" data-cover="4.jpg">
+          <span class="track-num">01</span>
+          <div>
+            <h3>Ты любишь танцевать</h3>
+            <p>CUPSIZE</p>
+          </div>
+          <b>▶</b>
+        </div>
+
+        <div class="track" data-title="Юра Юра" data-src="music/yura-yura.mp3" data-cover="URA.webp">
+          <span class="track-num">02</span>
+          <div>
+            <h3>Юра Юра</h3>
+            <p>CUPSIZE</p>
+          </div>
+          <b>▶</b>
+        </div>
+
+        <div class="track" data-title="Прыгай, дура!" data-src="music/prygay-dura.mp3" data-cover="https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=900&auto=format&fit=crop">
+          <span class="track-num">03</span>
+          <div>
+            <h3>Прыгай, дура!</h3>
+            <p>CUPSIZE</p>
+          </div>
+          <b>▶</b>
+        </div>
+      </div>
+<div class="track" data-title="Или хотя бы завтра" data-src="music/CUPSIZE-ili_hotja_by_zavtra...-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">04</span>
+  <div>
+    <h3>Или хотя бы завтра</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Кислород" data-src="music/CUPSIZE-kislorod-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1506157786151-b8491531f063?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">05</span>
+  <div>
+    <h3>Кислород</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Минус плюс" data-src="music/CUPSIZE-minus_pljus-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1511379938547-c1f69419868d?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">06</span>
+  <div>
+    <h3>Минус плюс</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Печаль" data-src="music/CUPSIZE-pechal-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">07</span>
+  <div>
+    <h3>Печаль</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Твои поцелуи" data-src="music/CUPSIZE-tvoi_pocelui-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">08</span>
+  <div>
+    <h3>Твои поцелуи</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Улыбнись" data-src="music/CUPSIZE-ulybnis-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">09</span>
+  <div>
+    <h3>Улыбнись</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Тварь тварь тварь" data-src="music/CUPSIZE-tvartvartvartvar-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1514517220037-8f7f3b2c1f2a?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">10</span>
+  <div>
+    <h3>Тварь тварь тварь</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Пятый элемент" data-src="music/CUPSIZE-Pjatyj_Xlement-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1464375117522-1311dd6d5b5b?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">11</span>
+  <div>
+    <h3>Пятый элемент</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Воздух" data-src="music/CUPSIZE-Vozduh-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1500534623283-312aade485b7?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">12</span>
+  <div>
+    <h3>Воздух</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="track" data-title="Целую тебя" data-src="music/CUPSIZE-Celuju_Tebja-spaces.im.mp3" data-cover="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?q=80&w=900&auto=format&fit=crop">
+  <span class="track-num">13</span>
+  <div>
+    <h3>Целую тебя</h3>
+    <p>CUPSIZE</p>
+  </div>
+  <b>▶</b>
+</div>
+
+<div class="player">
+
+      <div class="player">
+        <div class="cover-box">
+          <img id="coverImage" src="4.jpg" alt="Обложка трека">
+        </div>
+
+        <h2>Сейчас играет</h2>
+
+        <p id="currentTrack" style="font-size:26px;font-weight:900;color:#f3b6cb">
+          Ты любишь танцевать
+        </p>
+
+        <audio id="audioPlayer" src="music/cupsize-ty-lyubish-tancevat.mp3" preload="metadata"></audio>
+
+        <div class="player-controls">
+          <button class="control-btn" id="prevTrack">⏮</button>
+          <button class="play-btn" id="playBtn">▶</button>
+          <button class="control-btn" id="nextTrack">⏭</button>
+        </div>
+
+        <div class="player-row">
+          <div class="bar" id="seekBar">
+            <div class="progress" id="progress"></div>
+          </div>
+        </div>
+
+        <div class="time-row">
+          <span id="currentTime">0:00</span>
+          <span id="durationTime">0:00</span>
+        </div>
+
+        <div class="visualizer" id="visualizer">
+          <span></span><span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+
+        <div class="volume-row">
+          <span>Громкость</span>
+          <input id="volumeControl" type="range" min="0" max="1" step="0.01" value="1">
+        </div>
+
+        <p id="playerStatus">на паузе</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+
+
+  
+<footer class="footer">
+  <div class="container">
+    <b>CUPSIZE</b>
+    <span>Официальное пространство артиста</span>
+    <span>CUPSIZE live</span>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

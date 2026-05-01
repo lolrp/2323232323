@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>CUPSIZE — Галерея</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,400;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;600;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+<div class="preloader" id="preloader">
+  <div class="preloader-text">CUPSIZE</div>
+  <div class="preloader-line"></div>
+</div>
+
+<div class="custom-cursor" id="customCursor"></div>
+  
+<header class="header">
+  <div class="nav-wrap">
+    <a class="logo glitch" href="index.html">CUPSIZE</a>
+
+    <nav class="nav">
+      <a href="about.html">Об артисте</a>
+      <a href="music.html">Музыка</a>
+      <a href="gallery.html">Галерея</a>
+      <a href="concerts.html">Концерты</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <div>
+      <button class="icon-btn" id="themeBtn" title="Сменить тему">◐</button>
+      <button class="icon-btn burger" id="menuBtn" title="Меню">☰</button>
+    </div>
+  </div>
+</header>
+
+<aside class="mobile-menu" id="mobileMenu">
+  <button class="icon-btn" id="closeMenu">×</button>
+
+  <nav>
+    <a href="about.html">Об артисте</a>
+    <a href="music.html">Музыка</a>
+    <a href="gallery.html">Галерея</a>
+    <a href="concerts.html">Концерты</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+</aside>
+
+
+  
+<main class="page">
+  <section class="container reveal">
+    <h1 class="section-title">Галерея</h1>
+
+    <p class="lead">
+      Визуальная часть проекта — это сцена, свет, тени, шум и кадры, похожие на случайные находки из личного архива.
+    </p>
+
+    <div class="gallery" style="margin-top:34px">
+      <img class="gallery-img" src="1.jpg" alt="Концертная атмосфера">
+      <img class="gallery-img" src="2.jpg" alt="Микрофон на сцене">
+      <img class="gallery-img" src="3.png" alt="Музыкальная сцена">
+      <img class="gallery-img" src="4.jpg" alt="Публика на концерте">
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal">
+  <button class="modal-close" id="modalClose">×</button>
+  <img id="modalImg" src="" alt="Открытое изображение">
+</div>
+
+
+  
+<footer class="footer">
+  <div class="container">
+    <b>CUPSIZE</b>
+    <span>Официальное пространство артиста</span>
+    <span>CUPSIZE live</span>
+  </div>
+</footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
